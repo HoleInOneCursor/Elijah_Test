@@ -15,13 +15,13 @@ A playable Minesweeper game built with pygame.
 Install Python 3.10 or newer, then install the dependency:
 
 ```bash
-python -m pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
 Start the game:
 
 ```bash
-python minesweeper.py
+python3 minesweeper.py
 ```
 
 ## Test
@@ -29,5 +29,5 @@ python minesweeper.py
 Run the board logic tests with:
 
 ```bash
-python -m unittest
+python3 -m unittest
 ```
