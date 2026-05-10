@@ -15,11 +15,11 @@ A playable Minesweeper game built with pygame.
 Install dependencies:
 
 ```bash
-python -m pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
 Start the game:
 
 ```bash
-python minesweeper.py
+python3 minesweeper.py
 ```
